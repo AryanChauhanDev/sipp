@@ -8,13 +8,13 @@
 
 <div align="center">
 
-**Official Sipp repository** · [Aryan Chauhan](https://github.com/AryanChauhan4547) maintains [AryanChauhan4547/sipp](https://github.com/AryanChauhan4547/sipp).
-Verify the owner and repository before installing a [release](https://github.com/AryanChauhan4547/sipp/releases). A fork is an independent copy and does not establish endorsement by the maintainer.
+**Official Sipp repository** · [Aryan Chauhan](https://github.com/AryanChauhanDev) maintains [AryanChauhanDev/sipp](https://github.com/AryanChauhanDev/sipp).
+Verify the owner and repository before installing a [release](https://github.com/AryanChauhanDev/sipp/releases). A fork is an independent copy and does not establish endorsement by the maintainer.
 
 
 # Sipp
 
-### [Preview Sipp on the web](https://aryanchauhan4547.github.io/sipp/) · iPhone, Android and desktop
+### [Preview Sipp on the web](https://aryanchauhandev.github.io/sipp/) · iPhone, Android and desktop
 
 [Features](#features) · [Architecture](#architecture) · [Run locally](#run-locally) · [Verification](#verification) · [Roadmap and limits](#roadmap-and-known-limits)
 
@@ -30,7 +30,7 @@ On supported iPhones, hold the Dynamic Island to see your progress and use **+25
 
 For a personal installation, connect your iPhone to a Mac with Xcode and a development certificate. After installing dependencies, run `npm run ios:personal`. Renew the build when its provisioning profile expires. Keep backups of your data before changing signing teams or uninstalling.
 
-[Android test builds](https://github.com/AryanChauhan4547/sipp/actions/workflows/android-test-apk.yml) · [Web preview](https://aryanchauhan4547.github.io/sipp/) · [Privacy](PRIVACY.md)
+[Android test builds](https://github.com/AryanChauhanDev/sipp/actions/workflows/android-test-apk.yml) · [Web preview](https://aryanchauhandev.github.io/sipp/) · [Privacy](PRIVACY.md)
 
 ## Install the web app
 
@@ -87,7 +87,7 @@ The application uses Expo's prebuild workflow. Native projects are generated fro
 ## Run locally
 
 ~~~bash
-git clone https://github.com/AryanChauhan4547/sipp.git
+git clone https://github.com/AryanChauhanDev/sipp.git
 cd sipp
 npm ci
 npx expo install --check
