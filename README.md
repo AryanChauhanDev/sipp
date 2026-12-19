@@ -1,3 +1,11 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:155e75,100:0e7490&height=200&section=header&text=Sipp&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Hydration%20tracking%20%C2%B7%20iPhone%20%C2%B7%20Android%20%C2%B7%20Web&descAlignY=58&descSize=18" alt="Sipp banner" width="100%" />
+
+<div align="center">
+<img src="assets/icon.png" alt="Sipp app icon" width="140" /><br />
+<img src="https://skillicons.dev/icons?i=ts,react,apple,androidstudio&theme=dark" alt="TypeScript, React, iOS and Android" />
+<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+</div>
+
 <div align="center">
 
 **Official Sipp repository** · [Aryan Chauhan](https://github.com/AryanChauhan4547) maintains [AryanChauhan4547/sipp](https://github.com/AryanChauhan4547/sipp).
