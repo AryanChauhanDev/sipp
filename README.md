@@ -1,22 +1,51 @@
+<img src="assets/banner.png" alt="Sipp banner" width="100%" />
+
+<div align="center">
+<img src="assets/icon.png" alt="Sipp app icon" width="140" /><br />
+<img src="https://skillicons.dev/icons?i=ts,react,apple,androidstudio&theme=dark" alt="TypeScript, React, iOS and Android" />
+<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+</div>
+
 <div align="center">
 
-<img src="assets/icon.png" alt="Sipp app icon" width="160" />
+**Official Sipp repository** · [Aryan Chauhan](https://github.com/AryanChauhanDev) maintains [AryanChauhanDev/sipp](https://github.com/AryanChauhanDev/sipp).
+Verify the owner and repository before installing a [release](https://github.com/AryanChauhanDev/sipp/releases). A fork is an independent copy and does not establish endorsement by the maintainer.
+
 
 # Sipp
 
-**Hydration tracking for iPhone, Android and desktop.**
+### [Preview Sipp on the web](https://aryanchauhandev.github.io/sipp/) · iPhone, Android and desktop
 
-[▶ Preview on the web](https://aryanchauhandev.github.io/sipp/) · [Features](#features) · [Architecture](#architecture) · [Run locally](#run-locally)
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-
+[Features](#features) · [Architecture](#architecture) · [Run locally](#run-locally) · [Verification](#verification) · [Roadmap and limits](#roadmap-and-known-limits)
 
 </div>
 
+Sipp helps a person record drinks, follow a daily hydration goal, and review recent intake. The app combines a Skia liquid dashboard with motion, local storage, history views, reminder preferences, and an Expo native build configuration.
+
+### Sipp 2.0 on iPhone
+
+Tap a scheduled hydration reminder to record **250 ml of water**. Dismissing it, receiving it or tapping a test alert leaves intake unchanged. If you tap by mistake, remove the entry in Insights → Logs.
+
+On supported iPhones, hold the Dynamic Island to see your progress and use **+250 ml**. With a Personal Team build this action opens Sipp to save the drink. The Lock Screen also shows the Live Activity. Enable notifications and sound in iOS Settings, then use Smart Reset Reminders → Test on lock screen in Sipp.
+
+For a personal installation, connect your iPhone to a Mac with Xcode and a development certificate. After installing dependencies, run `npm run ios:personal`. Renew the build when its provisioning profile expires. Keep backups of your data before changing signing teams or uninstalling.
+
+[Android test builds](https://github.com/AryanChauhanDev/sipp/actions/workflows/android-test-apk.yml) · [Web preview](https://aryanchauhandev.github.io/sipp/) · [Privacy](PRIVACY.md)
+
+### Sipp section gallery
+
+These genuine app captures cover the main user flow: Today, Drink selection, Insights, Pip's Garden, Logs and Settings.
+
 <p align="center">
-  <img src="docs/screenshots/sipp-today.png" alt="Sipp Today screen with liquid hydration dashboard" width="300" />
+  <img src="docs/screenshots/sipp-today.png" alt="Sipp Today hydration dashboard" width="180" />
+  <img src="docs/screenshots/sipp-drink.png" alt="Sipp Drink selection sheet" width="180" />
+  <img src="docs/screenshots/sipp-insights.png" alt="Sipp Insights breakdown" width="180" />
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/sipp-garden.png" alt="Sipp Pip's Garden" width="180" />
+  <img src="docs/screenshots/sipp-logs.png" alt="Sipp hydration logs" width="180" />
+  <img src="docs/screenshots/sipp-settings.png" alt="Sipp Settings" width="180" />
 </p>
 
 ## Install the web app
@@ -24,13 +53,6 @@
 Open Sipp in Safari and use Share → Add to Home Screen, or use Install app in Chrome. Launch once online to cache the app. Use JSON export and restore to transfer your data between browsers or devices. Smart web reminders require the app to be open. Calendar downloads create independent fixed alerts. Native widgets and Live Activities require a native build.
 
 Run `npm run build:pwa` to generate the GitHub Pages deployment under `dist` for the `/sipp/` base path. The Pages workflow publishes this directory with the privacy and support pages.
-
-## Architecture
-
-<p align="center">
-  <img src="assets/architecture.png" alt="Sipp architecture: Expo UI with Skia liquid dashboard, hydration state, local storage, reminders and iOS Live Activity" width="100%" />
-</p>
-
 
 ## Features
 
@@ -146,8 +168,3 @@ Focused fixes, accessibility improvements, documentation, and device verificatio
 Built with care for everyday hydration habits.
 
 </div>
-
-
-## License
-
-Released under the [MIT License](LICENSE).
