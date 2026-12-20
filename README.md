@@ -12,7 +12,17 @@
 ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 ![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 
+<img src="https://skillicons.dev/icons?i=ts,react,apple,androidstudio&theme=dark" alt="TypeScript, React, Apple and Android Studio" height="40" />
+
 </div>
+
+<p align="center">
+  <img src="docs/screenshots/sipp-today.png" alt="Sipp Today screen with liquid hydration dashboard" width="260" />
+  <img src="docs/screenshots/sipp-drink.png" alt="Sipp drink logging screen" width="260" />
+  <img src="docs/screenshots/sipp-insights.png" alt="Sipp Insights screen with intake history" width="260" />
+</p>
+
+<p align="center"><em>Today · Log a drink · Insights — genuine native screenshots.</em></p>
 
 ## Install the web app
 
@@ -20,9 +30,36 @@ Open Sipp in Safari and use Share → Add to Home Screen, or use Install app in 
 
 Run `npm run build:pwa` to generate the GitHub Pages deployment under `dist` for the `/sipp/` base path. The Pages workflow publishes this directory with the privacy and support pages.
 
+## Architecture
+
 <p align="center">
   <img src="assets/architecture.png" alt="Sipp architecture: Expo UI with Skia liquid dashboard, hydration state, local storage, reminders and iOS Live Activity" width="100%" />
 </p>
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/sipp-today.png" alt="Today" width="240" /><br /><strong>Today</strong><br />Liquid goal dashboard</td>
+    <td align="center"><img src="docs/screenshots/sipp-drink.png" alt="Log a drink" width="240" /><br /><strong>Log a drink</strong><br />Quick amounts and pour</td>
+    <td align="center"><img src="docs/screenshots/sipp-insights.png" alt="Insights" width="240" /><br /><strong>Insights</strong><br />History and streaks</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/sipp-garden.png" alt="Garden" width="240" /><br /><strong>Garden</strong><br />Progress plants</td>
+    <td align="center"><img src="docs/screenshots/sipp-logs.png" alt="Logs" width="240" /><br /><strong>Logs</strong><br />Timestamped entries</td>
+    <td align="center"><img src="docs/screenshots/sipp-settings.png" alt="Settings" width="240" /><br /><strong>Settings</strong><br />Goals and reminders</td>
+  </tr>
+</table>
+
+### On iPhone
+
+<p align="center">
+  <img src="docs/screenshots/ios-home.png" alt="Sipp widget on the iOS Home Screen" width="260" />
+  <img src="docs/screenshots/ios-dynamic-island.png" alt="Sipp Live Activity in the Dynamic Island" width="260" />
+  <img src="docs/screenshots/ios-dynamic-island-expanded.png" alt="Expanded Sipp Live Activity" width="260" />
+</p>
+
+<p align="center"><em>Home Screen widget · Dynamic Island Live Activity · Expanded view.</em></p>
 
 ## Features
 
