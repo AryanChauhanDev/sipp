@@ -1,4 +1,6 @@
-<img src="assets/banner.png" alt="Sipp banner" width="100%" />
+<p align="center">
+  <img src="assets/banner.png" alt="Sipp — hydration tracking for iPhone, Android and desktop" width="100%" />
+</p>
 
 <div align="center">
 <img src="assets/icon.png" alt="Sipp app icon" width="140" /><br />
@@ -53,6 +55,10 @@ These genuine app captures cover the main user flow: Today, Drink selection, Ins
 Open Sipp in Safari and use Share → Add to Home Screen, or use Install app in Chrome. Launch once online to cache the app. Use JSON export and restore to transfer your data between browsers or devices. Smart web reminders require the app to be open. Calendar downloads create independent fixed alerts. Native widgets and Live Activities require a native build.
 
 Run `npm run build:pwa` to generate the GitHub Pages deployment under `dist` for the `/sipp/` base path. The Pages workflow publishes this directory with the privacy and support pages.
+
+<p align="center">
+  <img src="assets/architecture.png" alt="Sipp architecture: Expo UI with Skia liquid dashboard, hydration state, local storage, reminders and iOS Live Activity" width="100%" />
+</p>
 
 ## Features
 
