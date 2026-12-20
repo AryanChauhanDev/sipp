@@ -45,6 +45,22 @@ These screenshots were captured from the current iOS build and are kept in [`doc
   <img src="docs/screenshots/ios-dynamic-island.png" alt="Sipp Dynamic Island compact Live Activity" width="220" />
 </p>
 
+### Sipp section gallery
+
+These genuine app captures cover the main user flow: Today, Drink selection, Insights, Pip's Garden, Logs and Settings.
+
+<p align="center">
+  <img src="docs/screenshots/sipp-today.png" alt="Sipp Today hydration dashboard" width="180" />
+  <img src="docs/screenshots/sipp-drink.png" alt="Sipp Drink selection sheet" width="180" />
+  <img src="docs/screenshots/sipp-insights.png" alt="Sipp Insights breakdown" width="180" />
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/sipp-garden.png" alt="Sipp Pip's Garden" width="180" />
+  <img src="docs/screenshots/sipp-logs.png" alt="Sipp hydration logs" width="180" />
+  <img src="docs/screenshots/sipp-settings.png" alt="Sipp Settings" width="180" />
+</p>
+
 ## Install the web app
 
 Open Sipp in Safari and use Share → Add to Home Screen, or use Install app in Chrome. Launch once online to cache the app. Use JSON export and restore to transfer your data between browsers or devices. Smart web reminders require the app to be open. Calendar downloads create independent fixed alerts. Native widgets and Live Activities require a native build.
