@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/icon.png" alt="Sipp app icon" width="128" />
+<img src="assets/icon.png" alt="Sipp app icon" width="160" />
 
 # Sipp
 
