@@ -146,3 +146,8 @@ Focused fixes, accessibility improvements, documentation, and device verificatio
 Built with care for everyday hydration habits.
 
 </div>
+
+
+## License
+
+Released under the [MIT License](LICENSE).
